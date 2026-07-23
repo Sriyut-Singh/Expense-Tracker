@@ -1,0 +1,10 @@
+# Expense Tracker (Tkinter GUI Edition)
+# Author: SRIYUT SINGH
+#
+# Tkinter ships with the standard Python installer on Windows/macOS.
+# On Linux you may need to install it via your package manager, e.g.:
+#   Ubuntu/Debian: sudo apt install python3-tk
+#   Fedora:        sudo dnf install python3-tkinter
+#
+# pyinstaller is only needed if you want to build a standalone executable.
+pyinstaller>=6.0.0
