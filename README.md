@@ -147,8 +147,6 @@ expense_tracker/
 ├── build_windows.bat       # One-click Windows build script
 ├── build_unix.sh           # One-click macOS / Linux build script
 ├── README.md               # This file
-└── dist/
-    └── ExpenseTracker      # Built binary (after building)
 ```
 
 ---
